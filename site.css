@@ -1,0 +1,122 @@
+/* Marvin Garcia - styles communs. Couleurs de la charte : modifier ici. */
+@font-face{font-family:"DM Serif Display";src:url(assets/dm-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";src:url(assets/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(assets/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url(assets/poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--noir:#131313;--nuit:#000;--blanc:#fff;--gris:#f2f2f4;--gris2:#e2e2e6;--or:#a89268;--orfonce:#75623a;--orclair:#d6bd85;--encre:#1f1f1f;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.num,.nom{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;color:var(--noir);text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.6vw,4.4rem)}
+h2{font-size:clamp(2rem,3.8vw,3rem)}
+h3{font-size:1.35rem;font-weight:600;line-height:1.25;margin:0 0 8px;color:var(--noir)}
+h1::after,h2::after{content:"";display:block;width:72px;height:3px;background:var(--or);margin-top:22px}
+p{margin:0 0 1em}p:last-child{margin-bottom:0}
+a{color:var(--noir);text-underline-offset:4px}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0}
+.intro{max-width:62ch;font-size:1.15rem;margin-top:24px}
+.tete{margin-bottom:48px}
+.gris{background:var(--gris)}
+.noir{background:var(--noir);color:#f3f3f1}
+.noir h1,.noir h2,.noir h3,.noir a:not(.b){color:#fff}
+.noir h1::after,.noir h2::after{background:var(--orclair)}
+/* en-tete */
+header{position:sticky;top:0;z-index:20;background:var(--blanc);border-bottom:1px solid var(--gris2)}
+header .w{display:flex;align-items:center;gap:26px;height:84px}
+.marque{display:flex;align-items:center;gap:13px;text-decoration:none;margin-right:auto;flex:none}
+.marque img{width:54px;height:54px}
+.marque .nom{font-size:1.3rem;display:block}
+.marque small{display:block;font-size:.84rem;color:var(--orfonce);font-weight:500;margin-top:4px;line-height:1.2}
+nav{display:flex;gap:20px}
+nav a{text-decoration:none;color:var(--encre);font-size:.9rem;font-weight:500;padding:10px 0;flex:none;border-bottom:2px solid transparent;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:var(--noir);border-color:var(--or)}
+#menu{display:none;flex:none;min-height:44px;padding:0 18px;border:1.5px solid var(--noir);border-radius:10px;background:none;color:var(--noir);font:600 1rem Poppins,sans-serif;cursor:pointer}
+/* boutons */
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:12px;font-weight:600;font-size:1.05rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;text-align:center;transition:background .2s,color .2s}
+.plein{background:var(--noir);color:#fff}.plein:hover{background:var(--nuit)}
+.dore{background:var(--orclair);color:#131313}.dore:hover{background:#e8d4a6}
+.trait{border-color:currentColor;color:var(--noir)}.trait:hover{background:var(--gris2)}
+.noir .trait{color:#fff}.noir .trait:hover{background:#fff;color:var(--noir)}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+header .b{flex:none;min-height:46px;font-size:.95rem;padding:6px 16px;white-space:nowrap}
+/* accueil */
+.hero{padding:0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:stretch;min-height:min(740px,calc(100vh - 84px))}
+.hero .txt{align-self:center;padding:72px 0}
+.portrait{align-self:center;height:min(600px,calc(100vh - 180px));min-height:420px;border-radius:26px;overflow:hidden;border:3px solid var(--or)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.page-tete{padding:clamp(56px,8vw,96px) 0}
+/* grilles */
+.g2,.g3,.g4{display:grid;gap:20px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.c{background:var(--gris);border-radius:20px;padding:30px;display:block;color:inherit;text-decoration:none}
+.gris .c{background:var(--blanc)}
+.c.noir{background:var(--noir);color:#f3f3f1}
+a.c{transition:transform .25s,background .25s}a.c:hover{transform:translateY(-4px);background:var(--gris2)}
+a.c b{color:var(--noir);font-weight:600;display:block;margin-top:16px}
+.c svg{width:34px;height:34px;stroke:var(--noir);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px;display:block}
+.c.noir svg{stroke:var(--orclair)}
+.num{font-size:2.5rem;color:var(--orfonce);margin-bottom:14px;display:block}
+.noir .num{color:var(--orclair)}
+.duo{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.duo.egal{grid-template-columns:1fr 1fr;align-items:center}
+.cadre{border-radius:26px;overflow:hidden;border:3px solid var(--or)}
+.cadre img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+ul.l{list-style:none;margin:0;padding:0}ul.l li{padding:12px 0 12px 30px;position:relative;border-bottom:1px solid #a8926844}ul.l li:last-child{border:0}
+ul.l li::before{content:"";position:absolute;left:2px;top:22px;width:11px;height:6px;border-left:2px solid var(--or);border-bottom:2px solid var(--or);transform:rotate(-45deg)}
+.noir ul.l li::before{border-color:var(--orclair)}
+.srv{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;padding:48px 0;border-top:1px solid #a8926866}
+.srv:first-child{border:0;padding-top:0}.srv:last-child{padding-bottom:0}
+/* marbre de la carte de visite */
+.hero,.page-tete{background:var(--noir) url(assets/marbre-noir.jpg) center/cover;border-bottom:4px solid var(--or)}
+section.gris{background:var(--gris) url(assets/marbre-blanc.jpg) center/cover}
+.gris .c{border:1px solid var(--gris2)}
+/* formulaires */
+form{background:var(--gris);border-radius:24px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gris form{background:var(--blanc);border:1px solid var(--gris2)}
+form .t{grid-column:1/-1}
+label{font-weight:500;display:block}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;min-height:50px;border:1.5px solid #8d8d93;border-radius:10px;background:#fff;color:var(--encre);font:400 1.05rem Poppins,sans-serif}
+input:focus,select:focus,textarea:focus{border-color:var(--noir);outline:2px solid var(--noir);outline-offset:0}
+.case{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:1rem}.case input{width:22px;height:22px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--noir)}
+.miel{position:absolute;left:-9999px}
+.note{font-size:.95rem}
+.statut{font-weight:600;color:var(--noir)}.statut:empty{display:none}
+/* pied */
+footer{border-top:4px solid var(--or);background:var(--nuit);color:#dededc;padding:72px 0 40px}
+footer a{color:#fff}
+footer h2{color:#fff}footer h2::after{background:var(--orclair)}
+.fh{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-bottom:56px}
+.fh .act{margin:0}
+.fb{border-top:1px solid #ffffff2e;padding-top:32px;display:flex;gap:40px;align-items:center;justify-content:space-between}
+.fb .adv{width:150px;flex:none}
+.fb p{font-size:.95rem;margin:0 0 6px}
+.fb .marque{margin:0}.fb .marque img{border:1px solid var(--orclair);border-radius:9px}.fb .nom{color:#fff}.fb small{color:var(--orclair)}
+.liens{display:flex;flex-wrap:wrap;gap:4px 20px}
+.legal{max-width:780px}.legal h2{font-size:1.6rem;margin:44px 0 16px}.legal h2::after{display:none}.legal h2:first-child{margin-top:0}
+@media(max-width:1260px){
+ #menu{display:block}header .b{display:none}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--blanc);flex-direction:column;gap:0;padding:8px 20px 24px;border-bottom:1px solid var(--gris2);box-shadow:0 18px 30px #0002}
+ nav.ouvert{display:flex}nav a{padding:13px 0;font-size:1.15rem;border-bottom:1px solid var(--gris2)}
+ .g4{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .hero .w,.duo,.duo.egal,.srv,.fh{grid-template-columns:1fr;gap:36px}.srv{gap:22px}
+ .hero .txt{padding:56px 0 0}.portrait{height:460px;width:min(100%,440px);justify-self:center;margin-bottom:56px}
+ .g3{grid-template-columns:1fr}.fb{flex-direction:column;align-items:flex-start;gap:26px}
+ .cadre{max-width:440px}}
+@media(max-width:600px){body{font-size:17px}.g2,.g4,form{grid-template-columns:1fr}.act .b{width:100%}.c{padding:24px}.marque .nom{font-size:1.15rem}.marque{flex:0 1 auto;gap:10px}.marque small{font-size:.74rem}#menu{padding:0 13px}header .w{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.nb{white-space:nowrap}
+.duo.court{grid-template-columns:320px 1fr;align-items:center}
+@media(max-width:860px){.duo.court{grid-template-columns:1fr}}
+/* textes justifies, avec cesure pour eviter les grands blancs */
+main p,ul.l li,footer .intro{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
+.statut,.fb p{text-align:left}
+/* bareme apporteur d'affaires */
+.bar{margin:18px 0 20px}.bar div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-top:1px solid var(--gris2)}.bar div:last-child{border-bottom:1px solid var(--gris2)}
+.bar dd{margin:0;font:400 1.7rem/1.2 "DM Serif Display",Georgia,serif;color:var(--noir);white-space:nowrap;text-align:right}.bar small{font:400 .9rem Poppins,sans-serif}
+@media(max-width:600px){.bar dd{font-size:1.4rem}.bar small{display:block;text-align:right}}
