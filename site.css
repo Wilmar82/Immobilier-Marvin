@@ -1,8 +1,8 @@
 /* Marvin Garcia - styles communs. Couleurs de la charte : modifier ici. */
-@font-face{font-family:"DM Serif Display";src:url(assets/dm-serif.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Poppins";src:url(assets/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Poppins";src:url(assets/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Poppins";src:url(assets/poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url(dm-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";src:url(poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url(poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{--noir:#131313;--nuit:#000;--blanc:#fff;--gris:#f2f2f4;--gris2:#e2e2e6;--or:#a89268;--orfonce:#75623a;--orclair:#d6bd85;--encre:#1f1f1f;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
@@ -72,8 +72,8 @@ ul.l li::before{content:"";position:absolute;left:2px;top:22px;width:11px;height
 .srv{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;padding:48px 0;border-top:1px solid #a8926866}
 .srv:first-child{border:0;padding-top:0}.srv:last-child{padding-bottom:0}
 /* marbre de la carte de visite */
-.hero,.page-tete{background:var(--noir) url(assets/marbre-noir.jpg) center/cover;border-bottom:4px solid var(--or)}
-section.gris{background:var(--gris) url(assets/marbre-blanc.jpg) center/cover}
+.hero,.page-tete{background:var(--noir) url(marbre-noir.jpg) center/cover;border-bottom:4px solid var(--or)}
+section.gris{background:var(--gris) url(marbre-blanc.jpg) center/cover}
 .gris .c{border:1px solid var(--gris2)}
 /* formulaires */
 form{background:var(--gris);border-radius:24px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:20px}
