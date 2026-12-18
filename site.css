@@ -121,3 +121,5 @@ main p,ul.l li,footer .intro{text-align:justify;hyphens:auto;-webkit-hyphens:aut
 .bar dd{margin:0;font:400 1.7rem/1.2 "DM Serif Display",Georgia,serif;color:var(--noir);white-space:nowrap;text-align:right}.bar small{font:400 .9rem Poppins,sans-serif}
 @media(max-width:600px){.bar dd{font-size:1.4rem}.bar small{display:block;text-align:right}}
 .secours{margin-top:0}.secours[hidden]{display:none}
+[aria-invalid=true]{border-color:#b3261e;box-shadow:0 0 0 1px #b3261e}
+input,select,textarea{scroll-margin-top:140px}

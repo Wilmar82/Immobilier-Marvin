@@ -62,9 +62,29 @@ var DELAI = 8;
       envoi.disabled = false; envoi.textContent = texte;
     }
 
+    // Controle des champs avec un message toujours visible sous le bouton
+    form.noValidate = true;
+    function nomDuChamp(champ) { return champ.closest('label').firstChild.textContent.replace('*', '').trim(); }
+    function verifier() {
+      var fautifs = Array.prototype.filter.call(form.elements, function (c) { return c.willValidate && !c.checkValidity(); });
+      Array.prototype.forEach.call(form.elements, function (c) { c.removeAttribute('aria-invalid'); });
+      if (!fautifs.length) return true;
+      fautifs.forEach(function (c) { c.setAttribute('aria-invalid', 'true'); });
+      secours.hidden = true;
+      var vides = fautifs.filter(function (c) { return c.validity.valueMissing && c.type !== 'checkbox'; }).map(nomDuChamp);
+      var messages = [];
+      if (vides.length) messages.push('Il manque : ' + vides.join(', ') + '.');
+      if (fautifs.some(function (c) { return c.type === 'email'; })) messages.push("L'adresse e-mail n'est pas complète. Corrigez-la ou laissez ce champ vide.");
+      if (fautifs.some(function (c) { return c.type === 'checkbox'; })) messages.push("Cochez la case pour confirmer l'accord de la personne.");
+      statut.textContent = messages.join(' ');
+      fautifs[0].focus({ preventScroll: true });
+      return false;
+    }
+    form.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); });
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (form.elements._honey.value) return;
+      if (!verifier()) return;
       var envoiEnCours = form.dataset.numero = String(Number(form.dataset.numero || 0) + 1);
       var actuel = function () { return form.dataset.numero === envoiEnCours; };
       var requete = preparer(form);
