@@ -21,7 +21,8 @@ var DELAI = 8;
   function preparer(form) {
     var donnees = new FormData(form);
     if (!CLE_WEB3FORMS) return { url: form.action, donnees: donnees };
-    var sujet = donnees.get('_subject');
+    // Objet propre a chaque demande, pour que la messagerie ne les regroupe pas
+    var sujet = donnees.get('_subject') + ' : ' + [donnees.get('Nom') || donnees.get('Apporteur_nom'), donnees.get('Commune')].filter(Boolean).join(', ');
     ['_subject', '_template', '_captcha', '_honey'].forEach(function (n) { donnees.delete(n); });
     if (!donnees.get('email')) donnees.delete('email');
     donnees.append('access_key', CLE_WEB3FORMS);
