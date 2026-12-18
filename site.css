@@ -120,3 +120,4 @@ main p,ul.l li,footer .intro{text-align:justify;hyphens:auto;-webkit-hyphens:aut
 .bar{margin:18px 0 20px}.bar div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-top:1px solid var(--gris2)}.bar div:last-child{border-bottom:1px solid var(--gris2)}
 .bar dd{margin:0;font:400 1.7rem/1.2 "DM Serif Display",Georgia,serif;color:var(--noir);white-space:nowrap;text-align:right}.bar small{font:400 .9rem Poppins,sans-serif}
 @media(max-width:600px){.bar dd{font-size:1.4rem}.bar small{display:block;text-align:right}}
+.secours{margin-top:0}.secours[hidden]{display:none}
