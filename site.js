@@ -2,7 +2,7 @@
 
 // Cle Web3Forms : collez-la entre les apostrophes pour utiliser ce service.
 // Tant qu'elle est vide, les formulaires passent par FormSubmit.
-var CLE_WEB3FORMS = '';
+var CLE_WEB3FORMS = '51b4efe5-017f-44e1-87cb-2ce8526a765f';
 
 // Au-dela de ce delai (en secondes), le visiteur peut envoyer sa demande par WhatsApp ou e-mail.
 var DELAI = 8;
